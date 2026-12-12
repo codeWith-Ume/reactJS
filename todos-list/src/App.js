@@ -4,23 +4,10 @@ import './App.css';
 function App() {
   let myVariable = 345;
   return (
-    <div className="App">
-      <div>{myVariable}</div>
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+    <h1>My app</h1>
+    <p>Welcome to my app.</p>
+    </>
   );
 }
 
